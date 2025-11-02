@@ -10,6 +10,13 @@ Dataset
 - Description: Real-world dataset containing millions of accident records from 49 US states. 
   Each row represents one traffic accident with features such as severity, location, weather, and road conditions.
 
+## Dataset
+The dataset used in this project ("US_Accidents_March23.csv") is large (~188 MB) 
+and has been excluded from the GitHub repository to stay within size limits.
+Please download it from [Kaggle - US Accidents Dataset](https://www.kaggle.com/sobhanmoosavi/us-accidents)
+and place it inside the `data/` folder before running the scripts.
+
+
 Libraries Used
 library(tidyverse)
 library(data.table)
